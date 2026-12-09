@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-153910-33C2-SobolewskiUlasHankelZeroSetAutomaticity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a nonnegative integer $u$ with binary digits $\\varepsilon_j(u)$ indexed from the least significant digit, define\n$$\nS(u,t)=\\sum_{j\\ge 0}\\varepsilon_j(u)t^j,\\qquad\nH(n,t)=\\det\\bigl[S(i+j,t)\\bigr]_{0\\le i,j<n}.\n$$\nFix $t\\in\\mathbb{C}$ for which $H(n,t)=0$ at some $n\\ge 2$. Is the set $Z_t=\\{n\\ge 0\\mid H(n,t)=0\\}$ automatic?\n\nHere a set is automatic if a finite automaton recognizes the base-$b$ representations of its members for some integer $b\\ge 2$. Equivalently, for some such $b$ the family of membership sequences\n$$\n\\left\\{\\bigl(\\mathbf{1}_{Z_t}(b^e m+r)\\bigr)_{m\\ge 0}\\ \\middle|\\ e\\ge 0,\\ 0\\le r<b^e\\right\\}\n$$\nis finite.",
+          "title": "Automaticity of Hankel determinant zero sets (Sobolewski–Ulas, Problem 6.1)",
+          "value": "An affirmative answer gives a finite-state membership test on digit expansions for each parameter with a vanishing determinant of order at least two."
+        },
+        "zh": {
+          "statement": "对非负整数 $u$，令 $\\varepsilon_j(u)$ 为从最低位开始编号的二进制数位，定义\n$$\nS(u,t)=\\sum_{j\\ge 0}\\varepsilon_j(u)t^j,\\qquad\nH(n,t)=\\det\\bigl[S(i+j,t)\\bigr]_{0\\le i,j<n}.\n$$\n固定 $t\\in\\mathbb{C}$，假设存在 $n\\ge 2$ 使得 $H(n,t)=0$。集合 $Z_t=\\{n\\ge 0\\mid H(n,t)=0\\}$ 是否为自动集？\n\n若存在整数底数 $b\\ge 2$，使得某个有限自动机识别集合元素的 $b$ 进制表示，则称该集合为自动集。等价地，对某个这样的 $b$，下列指示序列族是有限的\n$$\n\\left\\{\\bigl(\\mathbf{1}_{Z_t}(b^e m+r)\\bigr)_{m\\ge 0}\\ \\middle|\\ e\\ge 0,\\ 0\\le r<b^e\\right\\}.\n$$",
+          "title": "Hankel 行列式零点指标集合的自动性（Sobolewski–Ulas 问题 6.1）",
+          "value": "若答案为是，则对每个在至少一个二阶或更高阶的行列式上取零的参数，都可通过有限自动机读取阶数的数位表示来判定该行列式是否为零。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Bartosz Sobolewski",
+          "Maciej Ulas"
+        ],
+        "locator": "§6, Problem 6.1, p. 35, “In particular, is this set automatic?”",
+        "path": "README.md",
+        "prior_credit": "Sobolewski and Ulas give a polynomial formula on the indices nₖ in Theorem 4.4. At doubled roots of unity, Theorems 5.4 and 5.5 give vanishing intervals and sparsity of the nonvanishing indices, while Theorem 5.10 exhibits a nonvanishing family. Theorem 5.11 and Corollary 5.12 construct more zeros from existing zeros under their hypotheses. These results supply partial information about the zero sets in Problem 6.1.",
+        "revision": "4a995d5ed97a96979695c7bf062ffbfe4c9a91c7",
+        "sha256": "b6dad6b58ade40e6735411face6d0bc8f706b574a59437d595fa3690e8ca01f1"
+      },
+      "state": "preparing",
+      "target_digest": "a7806e1cc21a329177bf5b14e35cfcd74f64c8bc597e60772dc904543e89e0b5"
+    }
+  }
 }
