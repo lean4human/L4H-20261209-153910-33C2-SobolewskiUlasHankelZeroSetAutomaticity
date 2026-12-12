@@ -30,3 +30,31 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     The parameter $t$ is any complex number satisfying the stated vanishing hypothesis. The base $b$ may depend on $t$. At $n=0$ the empty determinant has value $1$.
+
+## Source attribution
+
+Authors: Bartosz Sobolewski, Maciej Ulas
+
+Location: §6, Problem 6.1, p. 35, “In particular, is this set automatic?”
+
+Sobolewski and Ulas give a closed polynomial formula for a specified sequence of orders in Theorem Four point Four. For parameters twice a root of unity, Theorems Five point Four and Five point Five establish intervals of vanishing orders and bound the number of nonvanishing orders. Theorem Five point Ten gives an explicit family of nonvanishing orders. Theorem Five point Eleven propagates zeros given an odd vanishing order of at least three and a vanishing order of at least two, allowing those orders to coincide. The parameter must be nonzero and half of it must not be a root of unity. Under the same parameter conditions, Corollary Five point Twelve gives infinitely many vanishing orders from a single such odd order. These are partial results on the zero sets in Problem Six point One.
+
+Previous manuscript commit: `4a995d5ed97a96979695c7bf062ffbfe4c9a91c7`
+
+## 中文题名
+
+Hankel 行列式零点指标集合的自动性（Sobolewski–Ulas 问题 6.1）
+
+## 中文题面
+
+对非负整数 $u$，令 $\varepsilon_j(u)$ 为从最低位开始编号的二进制数位，定义
+$$
+S(u,t)=\sum_{j\ge 0}\varepsilon_j(u)t^j,\qquad
+H(n,t)=\det\bigl[S(i+j,t)\bigr]_{0\le i,j<n}.
+$$
+固定 $t\in\mathbb{C}$，假设存在 $n\ge 2$ 使得 $H(n,t)=0$。集合 $Z_t=\{n\ge 0\mid H(n,t)=0\}$ 是否为自动集？
+
+若存在整数底数 $b\ge 2$，使得某个有限自动机识别集合元素的 $b$ 进制表示，则称该集合为自动集。等价地，对某个这样的 $b$，下列指示序列族是有限的
+$$
+\left\{\bigl(\mathbf{1}_{Z_t}(b^e m+r)\bigr)_{m\ge 0}\ \middle|\ e\ge 0,\ 0\le r<b^e\right\}.
+$$
