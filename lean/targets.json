@@ -31,9 +31,9 @@
         ],
         "locator": "§6, Problem 6.1, p. 35, “In particular, is this set automatic?”",
         "path": "README.md",
-        "prior_credit": "Sobolewski and Ulas give a polynomial formula on the indices nₖ in Theorem 4.4. At doubled roots of unity, Theorems 5.4 and 5.5 give vanishing intervals and sparsity of the nonvanishing indices, while Theorem 5.10 exhibits a nonvanishing family. Theorem 5.11 and Corollary 5.12 construct more zeros from existing zeros under their hypotheses. These results supply partial information about the zero sets in Problem 6.1.",
-        "revision": "4a995d5ed97a96979695c7bf062ffbfe4c9a91c7",
-        "sha256": "b6dad6b58ade40e6735411face6d0bc8f706b574a59437d595fa3690e8ca01f1"
+        "prior_credit": "Sobolewski and Ulas give a closed polynomial formula for a specified sequence of orders in Theorem Four point Four. For parameters twice a root of unity, Theorems Five point Four and Five point Five establish intervals of vanishing orders and bound the number of nonvanishing orders. Theorem Five point Ten gives an explicit family of nonvanishing orders. Theorem Five point Eleven propagates zeros given an odd vanishing order of at least three and a vanishing order of at least two, allowing those orders to coincide. The parameter must be nonzero and half of it must not be a root of unity. Under the same parameter conditions, Corollary Five point Twelve gives infinitely many vanishing orders from a single such odd order. These are partial results on the zero sets in Problem Six point One.",
+        "revision": "5d4feab6a9d1d1d8eaf3909507b3b0ff60ddb2ab",
+        "sha256": "1feffe9e5786ba7e19cea3b9d045528261f03152e7b9d8d5e7a43ad4e30dc02e"
       },
       "state": "preparing",
       "target_digest": "a7806e1cc21a329177bf5b14e35cfcd74f64c8bc597e60772dc904543e89e0b5"
