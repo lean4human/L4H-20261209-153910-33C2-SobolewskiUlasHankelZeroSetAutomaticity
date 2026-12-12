@@ -24,6 +24,30 @@
           "value": "若答案为是，则对每个在至少一个二阶或更高阶的行列式上取零的参数，都可通过有限自动机读取阶数的数位表示来判定该行列式是否为零。"
         }
       },
+      "review": {
+        "boundary_cases": "Order zero gives the empty determinant of one. Order one has determinant zero and is included in the zero set. The vanishing witness must be of order at least two. Exponent zero yields the original membership sequence.",
+        "correspondence": {
+          "conclusion": "The set of all nonnegative orders where the complex determinant vanishes has finite membership kernel in some integer base of at least two for each parameter satisfying the hypothesis.",
+          "correspondence": "The finite set of membership predicates represents the finite family of binary indicator sequences by pointwise truth values. Quantifying over a base after the parameter and its hypothesis captures the unspecified base in the question.",
+          "definitions": "Page three specializes polynomial weights to successive powers of the parameter on binary digits counted from the least significant end. Its Hankel entry at a row and column is the weighted digit sum evaluated at the sum of those indices.",
+          "hypotheses": "Each complex parameter is subject to the existence of a natural order of at least two whose determinant vanishes. The witness order imposes no further restriction on the parameter or the conclusion.",
+          "reviewer": "site-review-U-TZUNlX9G5X1UbuGxTxlhJN4ZamahS53Tdgzp4NeLA",
+          "scope": "The registered proposition is the affirmative formulation of the separate automaticity sentence in Problem Six point One. The initial request for a structural description and the nearby questions on infinitude and root classification have separate scopes.",
+          "source_statement": "On page thirty-five, Problem Six point One fixes a complex parameter with a vanishing determinant at some order at least two and explicitly asks in its final sentence whether the zero-order set is automatic."
+        },
+        "dependencies": "The frozen Lean definitions use Mathlib for binary digits, complex arithmetic, finite matrices and finite sets. The correspondence interprets the conclusion by the standard finite-kernel characterization. Source results on particular orders are evidence about scope.",
+        "domains": "Inputs, orders, finite matrix indices, base, exponents, remainders and sequence indices use natural numbers. The parameter and determinant take complex values.",
+        "evidence": {
+          "audit_sha256": "a018d3604d543c34cab2223a2e7d4d29ae149e38604c52eee3083538b9f705e5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c7e0cb7e05707b0fb911a6c6d9a5bcb781a7e0fd0a5ba38d6dd9405227c4c456"
+        },
+        "nonvacuity": "Section Five records that the parameter zero has a vanishing determinant of order three, which meets the witness requirement. The kernel always contains the original membership sequence.",
+        "preparer": "site-publication-5d4feab6a9d1d1d8eaf3909507b3b0ff60ddb2ab",
+        "reviewer": "site-review-U-TZUNlX9G5X1UbuGxTxlhJN4ZamahS53Tdgzp4NeLA",
+        "source_sha256": "1feffe9e5786ba7e19cea3b9d045528261f03152e7b9d8d5e7a43ad4e30dc02e",
+        "target_digest": "a7806e1cc21a329177bf5b14e35cfcd74f64c8bc597e60772dc904543e89e0b5"
+      },
       "source": {
         "authors": [
           "Bartosz Sobolewski",
@@ -35,7 +59,7 @@
         "revision": "5d4feab6a9d1d1d8eaf3909507b3b0ff60ddb2ab",
         "sha256": "1feffe9e5786ba7e19cea3b9d045528261f03152e7b9d8d5e7a43ad4e30dc02e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a7806e1cc21a329177bf5b14e35cfcd74f64c8bc597e60772dc904543e89e0b5"
     }
   }
