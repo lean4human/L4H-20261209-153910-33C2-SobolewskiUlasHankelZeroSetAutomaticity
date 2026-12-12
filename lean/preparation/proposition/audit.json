@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The input zero contributes zero. The constant coefficient uses the zeroth power of the parameter, including when the parameter is zero.",
+      "clause": "binary-digit-sum",
+      "conclusion": "Summation over the finite digit list gives the paper’s weighted sum because all positions beyond the list have zero digits.",
+      "definitions": "Nat.digits in base two starts with the least significant digit. The list index gives the power of the parameter and each digit is cast to a complex number.",
+      "dependencies": "The definition uses natural-number digits, indexed lists and complex powers from the imported mathematical library.",
+      "hypotheses": "The binary digits are determined by the input. The polynomial weights require no assumption on the complex parameter.",
+      "nonvacuity": "The input one has digit sum one, which enters the off-diagonal positions of the determinant of order two.",
+      "quantifiers": "The digit sum takes every natural input and every complex parameter, with positions drawn from the binary expansion of the input.",
+      "scope_and_credit": "This is the polynomial-weight specialization in Section One, subsection One, page three, of the original paper by Sobolewski and Ulas.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one gives the single entry at input zero, hence determinant zero. Order zero uses the determinant of the empty matrix.",
+      "clause": "hankel-determinant",
+      "conclusion": "The square matrix and its determinant coincide with the Hankel matrix and Hankel determinant defined on page three at every positive order.",
+      "definitions": "Each matrix entry is the weighted binary digit sum of the sum of the row and column indices, and the Lean definition takes its determinant.",
+      "dependencies": "This definition uses the preceding digit sum and the determinant of a complex matrix indexed by a finite type.",
+      "hypotheses": "The entry construction applies to every complex parameter. A vanishing determinant is required only in the eventual implication.",
+      "nonvacuity": "At order two the weighted digit sum at input one supplies both off-diagonal entries, giving determinant negative one for every parameter.",
+      "quantifiers": "For every natural order, each row and column ranges over the natural indices below that order.",
+      "scope_and_credit": "The paper defines this determinant for positive orders on page three and asks about all nonnegative orders on page thirty-five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order one vanishes for all parameters and is excluded as a witness by the original lower bound of two.",
+      "clause": "parameter-and-witness",
+      "conclusion": "The implication asks for automaticity for each parameter for which the witness exists, with the conclusion depending on the parameter.",
+      "definitions": "The equation in the witness clause uses the exact complex Hankel determinant of the weighted binary digit-sum sequence.",
+      "dependencies": "This clause uses the declared Hankel determinant and ordinary existential quantification and equality over the given types.",
+      "hypotheses": "The witness order is at least two and its determinant equals zero. No further restriction on the complex parameter appears.",
+      "nonvacuity": "The paper reports vanishing at order three for parameter zero, so the hypothesis is attained by at least one parameter.",
+      "quantifiers": "The Lean implication universally quantifies the complex parameter and requires one natural witness order for that parameter.",
+      "scope_and_credit": "This is the opening hypothesis of Sobolewski and Ulas’s Problem Six point One on page thirty-five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The set contains order one and excludes order zero under the empty determinant convention. These memberships differ from the witness constraint.",
+      "clause": "zero-set-and-conclusion",
+      "conclusion": "The Lean goal asserts that the zero-order set is automatic, the affirmative direction of the paper’s final yes-or-no question.",
+      "definitions": "Membership means exact equality to zero in the complex numbers. The predicate on the set is the finite membership-kernel definition.",
+      "dependencies": "The set depends on the Hankel definition and feeds directly into the separately defined automaticity predicate.",
+      "hypotheses": "The witness order of at least two qualifies the parameter. The set comprehension itself ranges over every nonnegative order.",
+      "nonvacuity": "Every parameter satisfying the hypothesis has a member at the witness order as well as the order-one member.",
+      "quantifiers": "For a fixed qualifying parameter the set comprehension ranges over all natural orders, with membership tested separately at each order.",
+      "scope_and_credit": "The scope is the authors’ explicit automaticity question at the end of Problem Six point One, with the zero-order set specified immediately before it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero has the single remainder zero and returns the original membership sequence. Repeated subsequences represent the same function.",
+      "clause": "finite-kernel",
+      "conclusion": "Finiteness counts distinct subsequences. Pointwise membership predicates correspond bijectively to their binary indicator sequences, so the two finite-kernel formulations agree.",
+      "definitions": "For each exponent and remainder the function evaluates membership along the arithmetic subsequence with that power as step and the remainder as offset.",
+      "dependencies": "The manuscript uses the standard finite-kernel characterization of automatic sequences. Lean states kernel finiteness directly using finite sets.",
+      "hypotheses": "The base bound and remainder bound give precisely the admissible kernel indices. The sequence variable runs over all natural numbers.",
+      "nonvacuity": "The kernel always includes the original membership function, and constant membership sequences give a singleton kernel.",
+      "quantifiers": "A natural base of at least two is existentially chosen. The kernel ranges over all natural exponents and all natural remainders below the corresponding power.",
+      "scope_and_credit": "The authors ask whether the set is automatic on page thirty-five. The manuscript supplies the standard finite-kernel definition to make that question precise.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The base two is available whenever its kernel is finite. The question gives no single base for all parameters.",
+      "clause": "per-parameter-base",
+      "conclusion": "An affirmative answer can use a different base for different parameters, with one base covering the entire zero-order set for any fixed parameter.",
+      "definitions": "The base is a natural integer of at least two for representations of determinant orders. The input digit sum separately uses binary digits.",
+      "dependencies": "The order of quantification follows by unfolding the automaticity predicate in the consequent of the frozen target.",
+      "hypotheses": "The determinant-vanishing witness is the only condition on each complex parameter. The base must satisfy the kernel condition for that parameter’s set.",
+      "nonvacuity": "The parameter zero already satisfies the vanishing hypothesis, so the base requirement is applied on a nonempty parameter domain.",
+      "quantifiers": "The quantifier for the complex parameter is outside the consequent whose automaticity definition existentially chooses the base.",
+      "scope_and_credit": "Problem Six point One asks about automaticity without naming a base. The manuscript makes that reading explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Page three defines the matrix for positive orders, and the final question on page thirty-five ranges over nonnegative orders.",
+      "clause": "empty-determinant",
+      "conclusion": "The zero-order set excludes order zero. Altering its membership at a single order preserves recognizability because singletons are recognizable in each allowed base.",
+      "definitions": "At order zero the matrix is indexed by the empty finite type. Its determinant is the empty-product value of one.",
+      "dependencies": "The convention follows from the determinant on the empty finite index type and introduces no independent assumption.",
+      "hypotheses": "The order-zero convention applies to every complex parameter. An admissible witness still has order at least two.",
+      "nonvacuity": "The convention leaves the order-one member and every admissible witness of order at least two in the zero-order set.",
+      "quantifiers": "The determinant definition accepts every natural order and therefore includes zero in the range considered by the set comprehension.",
+      "scope_and_credit": "The manuscript explicitly supplies the empty determinant convention at the endpoint used by Sobolewski and Ulas.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c7e0cb7e05707b0fb911a6c6d9a5bcb781a7e0fd0a5ba38d6dd9405227c4c456",
+  "repository": "lean4human/L4H-20261209-153910-33C2-SobolewskiUlasHankelZeroSetAutomaticity",
+  "reviewer_operation": "site-review-U-TZUNlX9G5X1UbuGxTxlhJN4ZamahS53Tdgzp4NeLA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The review covers the entire automaticity sentence and its setup on page thirty-five of the original paper by Bartosz Sobolewski and Maciej Ulas, together with the definitions on page three. Each complex parameter with at least one vanishing determinant of order at least two is included. All nonnegative orders are eligible for membership in its zero set. For each such parameter the frozen statement asks for a base of at least two with a finite membership kernel. The empty determinant convention supplies order zero. The preceding request for a full structural description and the separate question about infinitely many vanishing orders have their own conclusions.",
+  "source_digest": "1feffe9e5786ba7e19cea3b9d045528261f03152e7b9d8d5e7a43ad4e30dc02e",
+  "target_id": "proposition"
+}
